@@ -1,0 +1,237 @@
+.page-content {
+  padding: 25px 40px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+  color: #333;
+  min-height: calc(100vh - 80px);
+}
+
+.page-content h1 {
+  color: #3f51b5;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.users-search {
+  width: 280px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  font-size: 1rem;
+}
+
+.add-btn {
+  background-color: #3f51b5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #303f9f;
+}
+
+.add-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+  align-items: center;
+}
+
+.add-form input,
+.add-form select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  flex: 1 1 150px;
+}
+
+.submit-btn {
+  padding: 10px 24px;
+  background-color: #009688;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #00796b;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+/* Buttons shared styles */
+.edit-btn,
+.delete-btn,
+.cancel-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+
+
+.edit-B {
+  background: #5c71e7;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: none;
+  margin-right: 4px;
+  cursor: pointer;
+}
+.delete-B {
+  background: #f50057;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #303f9f;
+}
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background-color: #999999;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #777777;
+}
+
+/* Align buttons neatly in a row within table cells */
+.users-table td > button {
+  min-width: 80px;
+}
+
+/* Optional: add spacing between inline inputs in edit mode */
+.users-table td input,
+.users-table td select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.users-table th,
+.users-table td {
+  text-align: left;
+  padding: 9px 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.users-table th {
+  background-color: #f5f5f5;
+  color: #555;
+  font-weight: 600;
+}
+
+.active {
+  color: #4caf50;
+  font-weight: 700;
+}
+
+.inactive {
+  color: #f44336;
+  font-weight: 700;
+}
+
+
+/* Mobile Responsive Styles */
+@media (max-width: 600px) {
+  .page-content {
+    padding: 14px 8px;
+    border-radius: 0;
+    min-height: calc(100vh - 60px);
+  }
+
+  .page-content h1 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+  }
+
+  .header-top {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .users-search {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+
+  .add-btn {
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  .add-form {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: stretch;
+  }
+
+  .add-form input,
+  .add-form select {
+    flex: 1 1 100%;
+    font-size: 0.95rem;
+    padding: 8px 10px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 1rem;
+    border-radius: 6px;
+  }
+
+  .users-table {
+    font-size: 0.9rem;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .users-table th,
+  .users-table td {
+    padding: 10px 12px;
+  }
+
+  .users-table th {
+    background-color: #f5f5f5;
+  }
+}

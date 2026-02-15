@@ -1,0 +1,261 @@
+/* =========================
+   GLOBAL ADMIN LAYOUT
+========================= */
+
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #0b1220, #070b15);
+  color: #e5e7eb;
+}
+
+.dashboard-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.dashboard-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+  backdrop-filter: blur(14px);
+}
+
+.topbar-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.topbar-subtitle {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* =========================
+   MAIN CONTENT AREA
+========================= */
+
+.dashboard-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background: transparent;
+  min-height: 100vh;
+}
+
+/* =========================
+   PAGE HEADERS
+========================= */
+
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.dashboard-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f9fafb;
+}
+
+.dashboard-subtitle {
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+.search-input {
+  padding: 10px 14px;
+  width: 280px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e5e7eb;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.search-input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+}
+
+/* =========================
+   WIDGET / DASHBOARD CARDS
+========================= */
+
+.widgets-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.widget-card {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.03)
+  );
+  border-radius: 18px;
+  padding: 22px;
+  color: #e5e7eb;
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.widget-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6);
+}
+
+.widget-info h3 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.widget-info p {
+  margin: 4px 0 0 0;
+  font-size: 0.9rem;
+  color: #c7d2fe;
+}
+
+/* =========================
+   GLASS CARD (REUSABLE)
+========================= */
+
+.admin-card,
+.reports-container,
+.imm-admin-page,
+.institutes-table-section {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.03)
+  );
+  border-radius: 18px;
+  padding: 28px;
+  color: #e5e7eb;
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   TABLES (DARK MODE)
+========================= */
+
+.imm-admin-table,
+.institutes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  color: #e5e7eb;
+}
+
+.imm-admin-table th,
+.institutes-table th {
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  padding: 8px 10px;
+  font-weight: 700;
+}
+
+.imm-admin-table td,
+.institutes-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.35);
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+
+.status-indicator,
+.imm-admin-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.status-indicator.active {
+  background: #10b981;
+  color: white;
+}
+
+.status-indicator.inactive {
+  background: #ef4444;
+  color: white;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+.imm-admin-add-btn,
+.imm-admin-submit-btn,
+.imm-admin-save-btn {
+  background: linear-gradient(135deg, #4f46e5, #2563eb);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.imm-admin-add-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* =========================
+   GLOBAL SAFETY NET
+========================= */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #070b15;
+}
